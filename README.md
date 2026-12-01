@@ -11,7 +11,7 @@
 
 ## Запуск
 ```powershell
-dotnet run --project Lab06_ClassesObjects
+dotnet run
 ```
 
 ## Результат виконання
